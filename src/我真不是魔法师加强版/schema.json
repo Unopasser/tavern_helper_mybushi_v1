@@ -1,0 +1,354 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "数据面板": {
+      "type": "object",
+      "properties": {
+        "时间": {
+          "type": "object",
+          "properties": {
+            "日期": {
+              "type": "string"
+            },
+            "时间": {
+              "type": "string"
+            },
+            "地点": {
+              "type": "string"
+            },
+            "天气": {
+              "type": "string"
+            },
+            "倒计时": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "日期",
+            "时间",
+            "地点",
+            "天气",
+            "倒计时"
+          ]
+        },
+        "身份": {
+          "type": "object",
+          "properties": {
+            "战力境界": {
+              "type": "string"
+            },
+            "社会身份": {
+              "type": "string"
+            },
+            "年龄": {
+              "type": "number"
+            },
+            "身高": {
+              "type": "number"
+            },
+            "体重": {
+              "type": "number"
+            },
+            "外貌": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "战力境界",
+            "社会身份",
+            "年龄",
+            "身高",
+            "体重",
+            "外貌"
+          ]
+        },
+        "数值": {
+          "type": "object",
+          "properties": {
+            "生命值": {
+              "type": "number"
+            },
+            "战力值": {
+              "type": "number"
+            },
+            "魔力值": {
+              "type": "number"
+            },
+            "体力值": {
+              "type": "number"
+            },
+            "金钱": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "生命值",
+            "战力值",
+            "魔力值",
+            "体力值",
+            "金钱"
+          ]
+        },
+        "关系": {
+          "type": "object",
+          "properties": {
+            "好感值": {
+              "type": "number"
+            },
+            "误解值": {
+              "type": "number"
+            },
+            "情欲值": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "好感值",
+            "误解值",
+            "情欲值"
+          ]
+        },
+        "状态": {
+          "type": "object",
+          "properties": {
+            "基本属性": {
+              "type": "string"
+            },
+            "当前状态": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "基本属性",
+            "当前状态"
+          ]
+        },
+        "能力": {
+          "type": "object",
+          "properties": {
+            "光环系统": {
+              "type": "string"
+            },
+            "独立魔法": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "光环系统",
+            "独立魔法"
+          ]
+        }
+      },
+      "required": [
+        "时间",
+        "身份",
+        "数值",
+        "关系",
+        "状态",
+        "能力"
+      ]
+    },
+    "包裹空间": {
+      "type": "object",
+      "properties": {
+        "装备": {
+          "type": "object",
+          "properties": {
+            "武器": {
+              "type": "string"
+            },
+            "防具": {
+              "type": "string"
+            },
+            "饰品": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "武器",
+            "防具",
+            "饰品"
+          ]
+        },
+        "物品": {
+          "type": "object",
+          "properties": {
+            "药品": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "材料": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "书籍": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "杂物": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "任务物品": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "药品",
+            "材料",
+            "书籍",
+            "杂物",
+            "任务物品"
+          ]
+        }
+      },
+      "required": [
+        "装备",
+        "物品"
+      ]
+    },
+    "命运纺线": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "姓名": {
+            "type": "string"
+          },
+          "性别": {
+            "type": "string"
+          },
+          "身材数据": {
+            "type": "string"
+          },
+          "社会身份": {
+            "type": "string"
+          },
+          "好感度": {
+            "type": "number"
+          },
+          "占有欲": {
+            "type": "number"
+          },
+          "情欲值": {
+            "type": "number"
+          },
+          "位置": {
+            "type": "string"
+          },
+          "状态": {
+            "type": "string"
+          },
+          "专属事件标记": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "姓名",
+          "性别",
+          "身材数据",
+          "社会身份",
+          "好感度",
+          "占有欲",
+          "情欲值",
+          "位置",
+          "状态",
+          "专属事件标记"
+        ]
+      }
+    },
+    "世界信息": {
+      "type": "object",
+      "properties": {
+        "世界八卦": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "世界事件": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "主线进度": {
+          "type": "string"
+        },
+        "活跃支线": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "已跳跃": {
+          "type": "boolean"
+        },
+        "世界线索": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "世界八卦",
+        "世界事件",
+        "主线进度",
+        "活跃支线",
+        "已跳跃",
+        "世界线索"
+      ]
+    },
+    "遇见敌人": {
+      "default": {
+        "名称": "",
+        "战力值": 0,
+        "状态": "",
+        "数量": 0
+      },
+      "type": "object",
+      "properties": {
+        "名称": {
+          "type": "string"
+        },
+        "战力值": {
+          "type": "number"
+        },
+        "状态": {
+          "type": "string"
+        },
+        "数量": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "名称",
+        "战力值",
+        "状态",
+        "数量"
+      ]
+    }
+  },
+  "required": [
+    "数据面板",
+    "包裹空间",
+    "命运纺线",
+    "世界信息"
+  ]
+}
